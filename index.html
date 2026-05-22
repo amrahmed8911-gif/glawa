@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>افتتاح فرع قلوة – طريق الملك فهد</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Cairo',sans-serif;
+    background:
+    linear-gradient(
+    135deg,
+    #07111f 0%,
+    #10233f 35%,
+    #1a365d 70%,
+    #0b1728 100%);
+    color:#fff;
+    overflow-x:hidden;
+    padding:25px;
+    min-height:100vh;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    top:-50%;
+    right:-50%;
+    background:
+    radial-gradient(circle,rgba(255,255,255,.08) 1px,transparent 1px);
+    background-size:35px 35px;
+    animation:bgRotate 45s linear infinite;
+    z-index:-1;
+}
+
+@keyframes bgRotate{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+/* الهيدر */
+.header{
+    text-align:center;
+    background:
+    linear-gradient(
+    135deg,
+    #16345f 0%,
+    #234b83 45%,
+    #2d5fa8 100%);
+    padding:45px;
+    border-radius:35px;
+    margin-bottom:30px;
+    box-shadow:0 0 40px rgba(255,215,0,.35);
+}
+
+.header-icons{
+    display:flex;
+    justify-content:center;
+    margin-bottom:15px;
+}
+
+.opening-icon{
+    font-size:90px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+.header h1{
+    font-size:42px;
+    font-weight:900;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:22px;
+    color:#e8eefc;
+}
+
+/* صندوق المعلومات */
+.info-box{
+    background:rgba(12,28,52,.85);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,215,0,.25);
+    padding:30px;
+    border-radius:25px;
+    line-height:2.2;
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.highlight{
+    color:#ffd700;
+    font-weight:bold;
+}
+
+/* البطاقات */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:
+    linear-gradient(
+    145deg,
+    rgba(18,44,79,.95),
+    rgba(8,21,38,.95));
+    border-radius:25px;
+    padding:30px;
+    border:1px solid rgba(255,215,0,.25);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(255,215,0,.25);
+}
+
+.card h2{
+    color:#ffd700;
+    margin-bottom:18px;
+    font-size:28px;
+}
+
+.card p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+/* الأقسام */
+.section{
+    margin-top:30px;
+    background:rgba(12,28,52,.85);
+    border:1px solid rgba(255,215,0,.20);
+    padding:30px;
+    border-radius:25px;
+}
+
+.section h2{
+    color:#ffd700;
+    margin-bottom:18px;
+    font-size:30px;
+}
+
+.section p{
+    font-size:20px;
+    line-height:2;
+}
+
+/* زر الموقع */
+.location{
+    margin-top:35px;
+    text-align:center;
+}
+
+.location a{
+    display:inline-block;
+    background:
+    linear-gradient(
+    135deg,
+    #ffd700,
+    #ffb300);
+    color:#0b1728;
+    text-decoration:none;
+    padding:18px 45px;
+    border-radius:50px;
+    font-size:22px;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.location a:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 30px rgba(255,215,0,.55);
+}
+
+/* الفوتر */
+.footer{
+    text-align:center;
+    margin-top:45px;
+    font-size:24px;
+    color:#ffd700;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- الهيدر -->
+    <div class="header">
+
+        <div class="header-icons">
+            <span class="opening-icon">🎉</span>
+        </div>
+
+        <h1>افتتاح فرع قلوة – طريق الملك فهد</h1>
+
+        <p>المملكة العربية السعودية</p>
+
+    </div>
+
+    <!-- المعلومات -->
+    <div class="info-box">
+
+        <p>السادة / المحترمين</p>
+
+        <p>تحية طيبة وبعد ،،،،</p>
+
+        <p>
+            نحيط علم سيادتكم بأنه تم ــ بحمد الله تعالى ــ افتتاح فرع
+            <span class="highlight">
+                قلوة – طريق الملك فهد - السعودية
+            </span>
+        </p>
+
+        <p>
+            🏢 كود الفرع:
+            <span class="highlight">1499</span>
+        </p>
+
+        <p>
+            📅 تاريخ الافتتاح:
+            <span class="highlight">22 / 05 / 2026 م</span>
+        </p>
+
+        <p>
+            سائلين المولى عز وجل دوام التوفيق والنجاح.
+        </p>
+
+    </div>
+
+    <!-- بيانات الموظفين -->
+    <div class="cards">
+
+        <div class="card">
+            <h2>👤 مدير الفرع / أمين العهدة</h2>
+            <p>الاسم: رضا زغلول محمد</p>
+            <p>🆔 الرقم الوظيفي: 14240</p>
+            <p>📞 رقم الجوال: 966570538849</p>
+        </div>
+
+        <div class="card">
+            <h2>⭐ مشرف الفرع</h2>
+            <p>الاسم: عبدالرحمن الزهراني</p>
+            <p>🆔 الرقم الوظيفي: 2675</p>
+            <p>📞 رقم جوال المشرف: 966558852468</p>
+        </div>
+
+    </div>
+
+    <!-- عنوان الفرع -->
+    <div class="section">
+        <h2>📍 عنوان الفرع</h2>
+        <p>
+            قلوة – طريق الملك فهد – المملكة العربية السعودية
+        </p>
+    </div>
+
+    <!-- مواعيد العمل -->
+    <div class="section">
+        <h2>🕒 مواعيد العمل</h2>
+
+        <p>
+            📌 أيام العمل: من السبت إلى الخميس
+        </p>
+
+        <p>
+            📌 الجمعة: حسب مواعيد العمل المعتمدة للفرع
+        </p>
+    </div>
+
+    <!-- الموقع -->
+    <div class="location">
+        <a href="https://maps.app.goo.gl/b7TCDEihocgQjPv7A?g_st=iw" target="_blank">
+            📍 اضغط هنا للوصول إلى الفرع
+        </a>
+    </div>
+
+    <!-- الفوتر -->
+    <div class="footer">
+        ✨ وتفضلوا بقبول فائق الاحترام والتقدير ✨
+    </div>
+
+</div>
+
+</body>
+</html>
